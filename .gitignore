@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+.venv_compat/
+venv/
+env/
+
+# Datasets and databases
+data/
+*.db
+*.db-shm
+*.db-wal
+*.bak
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+
+# Generated files
+frontend/NUL.css
